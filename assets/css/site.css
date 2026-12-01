@@ -361,3 +361,5 @@ textarea.input{min-height:132px;resize:vertical;line-height:1.5}
 .map{min-height:clamp(440px,60vh,620px)}
 .price small{font-size:max(.2em,.9375rem)}
 .map-load{background:rgba(21,25,22,.85)}
+.foot-small .made{display:inline-flex;align-items:center;min-height:44px;margin-block:-12px;text-decoration:none;transition:color .2s var(--ease)}
+@media (hover:hover){.foot-small .made:hover{color:var(--accent)}}
