@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- DOMEN: zameniti https://www.domen-sajta.rs pravim domenom -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://www.domen-sajta.rs/</loc><xhtml:link rel="alternate" hreflang="sr" href="https://www.domen-sajta.rs/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.domen-sajta.rs/en/"/></url>
+  <url><loc>https://www.domen-sajta.rs/en/</loc><xhtml:link rel="alternate" hreflang="sr" href="https://www.domen-sajta.rs/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.domen-sajta.rs/en/"/></url>
+  <url><loc>https://www.domen-sajta.rs/apartman.html</loc><xhtml:link rel="alternate" hreflang="sr" href="https://www.domen-sajta.rs/apartman.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.domen-sajta.rs/en/apartman.html"/></url>
+  <url><loc>https://www.domen-sajta.rs/en/apartman.html</loc><xhtml:link rel="alternate" hreflang="sr" href="https://www.domen-sajta.rs/apartman.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.domen-sajta.rs/en/apartman.html"/></url>
+  <url><loc>https://www.domen-sajta.rs/galerija.html</loc><xhtml:link rel="alternate" hreflang="sr" href="https://www.domen-sajta.rs/galerija.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.domen-sajta.rs/en/galerija.html"/></url>
+  <url><loc>https://www.domen-sajta.rs/en/galerija.html</loc><xhtml:link rel="alternate" hreflang="sr" href="https://www.domen-sajta.rs/galerija.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.domen-sajta.rs/en/galerija.html"/></url>
+  <url><loc>https://www.domen-sajta.rs/sadrzaji.html</loc><xhtml:link rel="alternate" hreflang="sr" href="https://www.domen-sajta.rs/sadrzaji.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.domen-sajta.rs/en/sadrzaji.html"/></url>
+  <url><loc>https://www.domen-sajta.rs/en/sadrzaji.html</loc><xhtml:link rel="alternate" hreflang="sr" href="https://www.domen-sajta.rs/sadrzaji.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.domen-sajta.rs/en/sadrzaji.html"/></url>
+  <url><loc>https://www.domen-sajta.rs/lokacija.html</loc><xhtml:link rel="alternate" hreflang="sr" href="https://www.domen-sajta.rs/lokacija.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.domen-sajta.rs/en/lokacija.html"/></url>
+  <url><loc>https://www.domen-sajta.rs/en/lokacija.html</loc><xhtml:link rel="alternate" hreflang="sr" href="https://www.domen-sajta.rs/lokacija.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.domen-sajta.rs/en/lokacija.html"/></url>
+  <url><loc>https://www.domen-sajta.rs/cene.html</loc><xhtml:link rel="alternate" hreflang="sr" href="https://www.domen-sajta.rs/cene.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.domen-sajta.rs/en/cene.html"/></url>
+  <url><loc>https://www.domen-sajta.rs/en/cene.html</loc><xhtml:link rel="alternate" hreflang="sr" href="https://www.domen-sajta.rs/cene.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.domen-sajta.rs/en/cene.html"/></url>
+  <url><loc>https://www.domen-sajta.rs/kontakt.html</loc><xhtml:link rel="alternate" hreflang="sr" href="https://www.domen-sajta.rs/kontakt.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.domen-sajta.rs/en/kontakt.html"/></url>
+  <url><loc>https://www.domen-sajta.rs/en/kontakt.html</loc><xhtml:link rel="alternate" hreflang="sr" href="https://www.domen-sajta.rs/kontakt.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.domen-sajta.rs/en/kontakt.html"/></url>
+  <url><loc>https://www.domen-sajta.rs/privatnost.html</loc><xhtml:link rel="alternate" hreflang="sr" href="https://www.domen-sajta.rs/privatnost.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.domen-sajta.rs/en/privatnost.html"/></url>
+  <url><loc>https://www.domen-sajta.rs/en/privatnost.html</loc><xhtml:link rel="alternate" hreflang="sr" href="https://www.domen-sajta.rs/privatnost.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.domen-sajta.rs/en/privatnost.html"/></url>
+</urlset>

@@ -1,0 +1,10 @@
+# Radni materijal (ne ide na sajt)
+.claude/
+screenshots/
+predlozi/
+slike_original/
+CLAUDE.md
+PROMPT.md
+Thumbs.db
+desktop.ini
+.DS_Store

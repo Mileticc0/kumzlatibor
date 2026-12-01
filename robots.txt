@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /predlozi/
+
+Sitemap: https://www.domen-sajta.rs/sitemap.xml
